@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Coding Mentor</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Header -->
+    <header>
+
+        <div class="logo">
+
+            <div class="robot">🤖</div>
+
+            <div>
+                <h1>AI Coding Mentor</h1>
+                <p>Your intelligent coding companion</p>
+            </div>
+
+        </div>
+
+        <div class="status">
+            <span></span>
+            AI Online
+        </div>
+
+    </header>
+
+
+    <!-- Main -->
+    <main>
+
+        <!-- LEFT SIDE -->
+        <section class="editor-section">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Code Editor</h2>
+                    <p>Write or paste your code</p>
+                </div>
+
+                <select id="language">
+                    <option value="C">C</option>
+                    <option value="C++">C++</option>
+                    <option value="Java">Java</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="Python">Python</option>
+                </select>
+
+            </div>
+
+
+            <div class="editor">
+
+                <div class="editor-top">
+
+                    <div class="dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <p id="fileName">main.c</p>
+
+                    <p class="line-info" id="lineInfo">
+                        Lines: 1
+                    </p>
+
+                </div>
+
+                <textarea
+                    id="code"
+                    spellcheck="false"
+                    placeholder="// Write your code here..."></textarea>
+
+            </div>
+
+
+            <div class="editor-buttons">
+
+                <button id="exampleBtn" class="secondary-btn">
+                    📄 Load Example
+                </button>
+
+                <button id="clearBtn" class="secondary-btn">
+                    🗑 Clear
+                </button>
+
+                <button id="analyzeBtn" class="analyze-btn">
+
+                    <span class="btn-icon">⚡</span>
+
+                    <span id="buttonText">
+                        Analyze Code
+                    </span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT SIDE -->
+        <section class="analysis-section">
+
+            <div class="analysis-header">
+
+                <div>
+                    <h2>AI Analysis</h2>
+                    <p>Smart feedback for your code</p>
+                </div>
+
+                <div class="ai-icon">
+                    ✨
+                </div>
+
+            </div>
+
+
+            <!-- Summary -->
+            <div id="summary" class="summary">
+                <div>
+                    <strong id="errorCount">0</strong>
+                    <span>Errors</span>
+                </div>
+
+                <div>
+                    <strong id="warningCount">0</strong>
+                    <span>Warnings</span>
+                </div>
+
+                <div>
+                    <strong id="successCount">0</strong>
+                    <span>Checks</span>
+                </div>
+            </div>
+
+
+            <!-- Loading -->
+            <div id="loading" class="loading">
+
+                <div class="loader"></div>
+
+                <p>AI is analyzing your code...</p>
+
+            </div>
+
+
+            <!-- Error -->
+            <div class="result-card error-card">
+
+                <div class="card-title">
+                    <span class="icon">🐛</span>
+                    <h3>Errors</h3>
+                </div>
+
+                <div id="errors">
+                    <p class="empty-message">
+                        No analysis yet.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Explanation -->
+            <div class="result-card explanation-card">
+
+                <div class="card-title">
+                    <span class="icon">💡</span>
+                    <h3>Explanation</h3>
+                </div>
+
+                <div id="explanation">
+                    <p>
+                        Your code explanation will appear here.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Fix -->
+            <div class="result-card fix-card">
+
+                <div class="card-title">
+                    <span class="icon">🔧</span>
+                    <h3>Suggested Fix</h3>
+                </div>
+
+                <div id="fix">
+                    <p>
+                        AI suggestions will appear here.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Concept -->
+            <div class="result-card concept-card">
+
+                <div class="card-title">
+                    <span class="icon">📚</span>
+                    <h3>Concept</h3>
+                </div>
+
+                <div id="concept">
+                    <p>
+                        Programming concepts will appear here.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Built with ❤️ for Hackathon</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
